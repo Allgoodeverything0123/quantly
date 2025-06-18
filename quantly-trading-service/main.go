@@ -52,9 +52,5 @@ func init() {
 }
 
 func main() {
-	// var stocks []*models.Stock = data.GetStocksFinancialIndexes()
-	// for _, stock := range stocks {
-	// 	fmt.Println(stock)
-	// }
 	automate.AutomateController()
 }
